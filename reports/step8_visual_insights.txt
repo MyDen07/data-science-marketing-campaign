@@ -1,0 +1,8 @@
+Step 8 — Visual Insights (one-liners)
+--------------------------------------
+• Top revenue product: MntWines with 678,518 total.
+• Lowest revenue product: MntFruits with 58,595 total.
+• Last-campaign acceptance peaks in age band 70–79 at 25.0%.
+• Country with highest last-campaign acceptance: ME at 66.7% (n=3).
+• Children vs spending shows Spearman ρ=-0.48 (sign indicates direction; magnitude shows strength).
+• Most complaints from education group: Graduation (n=14).

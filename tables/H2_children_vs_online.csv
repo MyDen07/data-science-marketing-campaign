@@ -1,0 +1,4 @@
+pair,n,rho,p_value,test,n_parent0,n_parent1,U,effect_r
+Children_Total vs NumWebPurchases,2240.0,-0.18545513007519693,8.806212745922118e-19,,,,,
+Children_Total vs Web_Purchase_Share,2234.0,0.27034464164896366,1.0211611036849524e-38,,,,,
+,,,4.1407938142588206e-08,Mann-Whitney: NumWebPurchases ~ Is_Parent,638.0,1602.0,586201.5,0.11495055838496082

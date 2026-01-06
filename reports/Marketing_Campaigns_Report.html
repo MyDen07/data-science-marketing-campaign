@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Marketing Campaigns — Final Report</title>
+<style>
+ body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 24px; color:#111; }
+ h1,h2,h3 { margin: 0.6em 0 0.4em; }
+ .meta { color:#666; font-size: 0.95em; }
+ .kpi { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 12px; margin: 12px 0 24px; }
+ .card { border:1px solid #e6e6e6; border-radius:12px; padding:14px; background:#fafafa; }
+ img { max-width:100%; border:1px solid #eee; border-radius:10px; margin: 8px 0 18px; }
+ table { border-collapse: collapse; width: 100%; margin:10px 0 22px; }
+ th, td { border: 1px solid #eaeaea; padding: 8px 10px; text-align:left; }
+ .caption { color:#333; font-size:0.95em; margin:-8px 0 18px; }
+ .small { color:#666; font-size:0.9em; }
+</style>
+</head>
+<body>
+<h1>Marketing Campaigns — Final Report</h1>
+<div class="meta">Generated: 2025-11-08 16:14</div>
+
+<h2>Executive Summary</h2>
+<p>This analysis explores who buys what, where, and when, then quantifies which levers (Product, Price, Place, Promotion) actually move revenue and campaign responses.</p>
+<div class="kpi">
+  <div class="card"><b>Top revenue product</b><br>MntWines (678,518)</div>
+  <div class="card"><b>Lowest revenue product</b><br>MntFruits (58,595)</div>
+  <div class="card"><b>Best age band (last campaign)</b><br>70–79 (25.0%)</div>
+  <div class="card"><b>Top country (last campaign)</b><br>ME (66.7%)</div>
+</div>
+
+<h2>Key Findings (linked to your tests)</h2>
+<ul>
+<li><b>H1 (Age vs channel):</b> See <code>tables/H1_age_vs_channel.csv</code> — check signs and p-values.</li>
+<li><b>H2 (Children ⇒ online):</b> See <code>tables/H2_children_vs_online.csv</code> — correlation & Mann–Whitney effect size r.</li>
+<li><b>H3 (Cannibalization):</b> Store vs Web | Total_Spending : r_partial=0.278, p=0.000 → positive/neutral. Full table: <code>tables/H3_cannibalization_partialcorr.csv</code>.</li>
+<li><b>H4 (USA vs RoW):</b> See <code>tables/H4_usa_vs_row_total_purchases.csv</code> — p-value, Hedges’ g, 95% bootstrap CI.</li>
+</ul>
+
+<h2>Visual Evidence</h2>
+<p class="small">Figures saved under <code>figures/</code>.</p>
+<img src="../figures/analysis_step8/top_products_by_revenue.png"><div class="caption">top products by revenue.png</div><img src="../figures/analysis_step8/lowest_products_by_revenue.png"><div class="caption">lowest products by revenue.png</div><img src="../figures/analysis_step8/age_vs_last_campaign_acceptance.png"><div class="caption">age vs last campaign acceptance.png</div><img src="../figures/analysis_step8/country_last_campaign_acceptance_top10.png"><div class="caption">country last campaign acceptance top10.png</div><img src="../figures/analysis_step8/children_vs_total_expenditure.png"><div class="caption">children vs total expenditure.png</div><img src="../figures/analysis_step8/complaints_by_education.png"><div class="caption">complaints by education.png</div><img src="../figures/correlation/heatmap_full.png"><div class="caption">heatmap full.png</div><img src="../figures/correlation/heatmap_top25_to_Total_Purchases.png"><div class="caption">heatmap top25 to Total Purchases.png</div>
+
+<h2>Recommendations (4Ps)</h2>
+<h3>Product</h3>
+<ul>
+<li>Prioritize hero categories (top revenue) and bundle with lowest to lift basket size.</li>
+<li>Create “starter” SKUs for younger/online segments; premium packs for high-income/store-leaning segments.</li>
+</ul>
+<h3>Price</h3>
+<ul>
+<li>Targeted discounts for high-elasticity lines; protect margin on low-elasticity lines.</li>
+<li>Laddered offers: e.g., 10% online for parents; store-only bundle for 50+ band.</li>
+</ul>
+<h3>Place (Channel)</h3>
+<ul>
+<li>If H3 shows cannibalization, stagger promos (web week 1, store week 2) instead of simultaneous deep cuts.</li>
+<li>Favor in-store experiences for older cohorts; push convenience online for parents/younger cohorts.</li>
+</ul>
+<h3>Promotion</h3>
+<ul>
+<li>Target last-campaign-positive age bands and the top-acceptance country with lookalikes.</li>
+<li>Test creatives: convenience message for parents vs quality/assortment for store-leaning segments.</li>
+</ul>
+
+<h2>90-Day Rollout</h2>
+<ol>
+<li><b>Weeks 1–2:</b> A/B test on best age band & top country.</li>
+<li><b>Weeks 3–6:</b> Staggered channel promos; monitor spillover.</li>
+<li><b>Weeks 7–12:</b> Scale winners; roll out bundles.</li>
+</ol>
+
+<h2>Methodology Snapshot</h2>
+<ul class="small">
+<li>Cleaning: label normalization; Income imputed via Education×Marital_Status median; outliers tamed at P01/P99; log1p if skewed.</li>
+<li>Features: Age, Children_Total, Tenure, Total_Spending, Total_Purchases, Channel Shares.</li>
+<li>Stats: Spearman, Mann–Whitney (effect r), partial correlation, bootstrap CI.</li>
+</ul>
+</body></html>

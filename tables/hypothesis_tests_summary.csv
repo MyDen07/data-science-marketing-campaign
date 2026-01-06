@@ -1,0 +1,10 @@
+pair,n,rho,p_value,hypothesis,test,n_parent0,n_parent1,U,effect_r,r_partial,usa_label,n_USA,n_RoW,MWU_U,hedges_g,mean_diff_USA_minus_RoW,boot_CI95_low,boot_CI95_high,USA_mean,RoW_mean
+Age vs Store_Purchase_Share,2234.0,-0.11414928965758325,6.303827673011595e-08,H1: Age vs Channel Share,,,,,,,,,,,,,,,,
+Age vs Web_Purchase_Share,2234.0,-0.02404857275461808,0.2558774877118572,H1: Age vs Channel Share,,,,,,,,,,,,,,,,
+Age vs Catalog_Purchase_Share,2234.0,0.14029981902191113,2.7279177484822023e-11,H1: Age vs Channel Share,,,,,,,,,,,,,,,,
+Children_Total vs NumWebPurchases,2240.0,-0.18545513007519693,8.806212745922118e-19,H2: Children vs Online,,,,,,,,,,,,,,,,
+Children_Total vs Web_Purchase_Share,2234.0,0.27034464164896366,1.0211611036849524e-38,H2: Children vs Online,,,,,,,,,,,,,,,,
+,,,4.1407938142588206e-08,H2: Children vs Online,Mann-Whitney: NumWebPurchases ~ Is_Parent,638.0,1602.0,586201.5,0.11495055838496082,,,,,,,,,,,
+Store vs Web | Total_Spending,2240.0,,4.3096389482798784e-41,H3: Cannibalization,,,,,,0.2781947063696,,,,,,,,,,
+Store vs Catalog | Total_Spending,2240.0,,0.02383515405245013,H3: Cannibalization,,,,,,0.04774590347700424,,,,,,,,,,
+,,,0.13989218865340303,H4: USA vs RoW,,,,,,,US,109.0,2131.0,125847.5,0.14239897168647148,1.010863621765207,-0.29670285733966095,2.3796251759737266,13.503027522935783,12.485312060065697
